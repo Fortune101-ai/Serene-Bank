@@ -1,0 +1,31 @@
+# ── Environment & secrets ────────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# ── Node / Next.js ───────────────────────────────────────────
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+npm-debug.log*
+# ── Java / Maven ─────────────────────────────────────────────
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+# ── IDE ──────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+!.vscode/extensions.json
+# ── Logs (never commit runtime logs) ─────────────────────────
+logs/*.log
+*.log
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+# ── Docker ───────────────────────────────────────────────────
+docker-compose.override.yml

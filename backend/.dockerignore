@@ -1,0 +1,12 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.iml
+.idea/
+.git/
+.gitignore
+README.md
+Dockerfile
+.dockerignore
+HELP.md
+*.log
+src/test/
